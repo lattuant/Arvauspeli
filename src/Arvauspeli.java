@@ -5,14 +5,17 @@ public class Arvauspeli {
         Scanner scanner = new Scanner(System.in);
 
         String oikeaNimi = "Matti";
+        String arvaus = "";
 
-        System.out.println("Arvaa nimi:");
-        String arvaus = scanner.nextLine();
+        while (!arvaus.equals(oikeaNimi)) {
+            System.out.println("Arvaa nimi:");
+            arvaus = scanner.nextLine();
 
-        if (arvaus.equals(oikeaNimi)) {
-            System.out.println("Onneksi olkoon!");
-        } else {
-            System.out.println("Väärin!");
+            if (arvaus.equals(oikeaNimi)) {
+                System.out.println("Onneksi olkoon!");
+            } else {
+                System.out.println("Väärin! Yritä uudelleen.");
+            }
         }
 
         scanner.close();
